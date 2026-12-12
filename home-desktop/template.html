@@ -279,7 +279,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;margin:0}
 
 <section class="today" id="today">
  <div class="wrap">
-  <div class="sech"><div><span class="eyebrow">Fresh every day</span><h2>Today at Ten Years Younger</h2><p>Our monthly specials, a new one nearly every day.</p></div><span class="datechip" id="datechip"></span></div>
+  <div class="sech"><div><span class="eyebrow">December</span><h2>Winter Specials at Ten Years Younger</h2><p>Take 20% off at checkout through December 31.</p></div><span class="datechip" id="datechip"></span></div>
   <div class="tgrid"><div class="tcard" id="tcard"></div><aside class="glass cup" id="cup"></aside></div>
  </div>
 </section>
@@ -351,8 +351,8 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;
  if(!live){ for(var i=0;i<DAYS.length;i++){ if(DAYS[i].start>t){cur=DAYS[i];idx=i;break} } }
  var card=document.getElementById('tcard'), cup=document.getElementById('cup');
  if(!cur){
-  card.innerHTML='<span class="k">This month</span><h3>See what is on at Ten Years Younger</h3><p class="tg">New specials are posted all the time.</p><div class="row" style="margin-top:22px"><a class="btn chrome" href="'+SITE+'specials" target="_top">See the specials</a><a class="btn ghost" href="'+BOOK+'" target="_top">Book now</a></div>';
-  cup.innerHTML='<span class="eyebrow">Specials</span><h3>Always something new</h3><p style="color:#4A6B66">Visit the specials page for the latest offers.</p>';
+  card.innerHTML='<span class="k">Through December 31</span><h3>20% off at checkout</h3><p class="tg">A winter gift to our clients. See the weekly specials and the full December offer.</p><p class="fine" style="margin-top:14px">Cannot be combined with any upgrades, weekly specials, memberships or existing discounts. Does not apply to toxins. No cash value.</p><div class="row" style="margin-top:22px"><a class="btn chrome" href="'+SITE+'specials" target="_top">See the specials</a><a class="btn ghost" href="'+BOOK+'" target="_top">Book now</a></div>';
+  cup.innerHTML='<span class="eyebrow">Every week</span><h3>Weekly specials</h3><p style="color:#4A6B66">Recurring offers on Tuesday, Wednesday, Friday and Saturday. See the specials page for details.</p>';
   return;
  }
  var deals=(cur.deals||[]), shown=deals.slice(0,6), more=deals.length-shown.length;

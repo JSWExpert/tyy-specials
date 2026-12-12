@@ -7,6 +7,7 @@ for x in days:
     x['start']=start
 days.append(dict(end='2026-11-28',start='2026-11-28',wd='NOV 28',title='The Thank You Gift',num='Free',em='thank you gift',tag='Take home the glow. A thank you gift is waiting.',deals=[],note='A free thank you gift with any retail purchase. Offer valid Saturday, November 28.'))
 days.sort(key=lambda x:x['start'])
+days=[x for x in days if x['end']>='2026-12-01']  # November calendar retired
 prods=[
  ("Collagen Boosting Hydrating Serum","collagen-boosting-hydrating-serum","139","1760c7_09ce62478ddb4621941d4268ef5b4990~mv2.png",1),
  ("Vitamin C Age Defying Antioxidant Serum","vitamin-c-age-defying-antioxidant-serum","205","1760c7_e0a7b354a75a472fb8f255bcb8c11011~mv2.png",0),
